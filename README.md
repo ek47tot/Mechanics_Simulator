@@ -5,7 +5,7 @@ The simulator contains two simulations: projectile motion and a momentum simulat
 The projectile motion simulation's intended use is as follows: 
 Select a projectile object; 
 Adjust parameters(starting height, angle, mass, velocity);
-Toggle or adjust any analytics tools i.e. the simulation speed slider, the projectile path tracing -one can hover over each plotted point to give information at each point in time - checkbox, the vector decomposition checkbox, the graph checkbox - when ticked allows user to select different graphs etc, 
+Toggle or adjust any analytics tools i.e. the simulation speed slider, the projectile path tracing -one can hover over each plotted point to give information at each point in time - checkbox, the vector decomposition checkbox, the graph checkbox - when ticked allows user to select different graphs etc; 
 Launch projectile via play button;
 Analytics and launching projectile step can be interchanged as such, one can open a graph by pausing a simulation, open graph form by ticking view graph checkbox, then resume simulation.
 

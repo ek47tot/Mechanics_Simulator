@@ -15,3 +15,5 @@ Adjust the parameters for each object(velocity, direction, mass, position);
 Toggle analytics tools i.e. graphs checkbox - velocity vs time, position vs time, momentum vs time;
 Start simulation;
 Analytics and starting simulation are interchangeable as such, one can open a graph by pausing simulation, open graph form by ticking view graph checkbox, then resume simulation.
+
+To run on Windows: Download Mechanics_Simulator from the Releases tab, extract all files to a folder, and run Mechanics_Simulator.exe
